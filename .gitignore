@@ -1,0 +1,8 @@
+# Keep the repository code-only. Opt in explicitly to new source files.
+*
+!/.gitignore
+!/README.md
+!/run_all.R
+!/Casualties.Rproj
+!/analysis/
+!/analysis/*.R
